@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>크러쉬 라이브 메들리 100만 뷰, ‘삐그덕’에서 ‘Beautiful’까지 | 팬덤뉴스</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/nanumgothic.css">
+<style>
+  :root { color-scheme:light; --paper:#fcfaf7; --ink:#201c19; --muted:#635853; --line:#d4c8c1; --plum:#7c253b; --lavender:#f0e5e8; --lime:#e4ede2; --orange:#f4e3d8; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.55 system-ui,"Noto Sans CJK KR",sans-serif; }
+  a { color:inherit; text-underline-offset:.2em; }
+  a:hover { text-decoration-thickness:2px; }
+  :focus-visible { outline:3px solid #955f00; outline-offset:3px; }
+  .masthead, main { max-width:1480px; margin:auto; padding-inline:clamp(14px,3vw,46px); }
+  .masthead { padding-top:1rem; }
+  .mast-grid { display:flex; justify-content:space-between; gap:1rem; align-items:end; border-top:7px solid var(--ink); padding:1.35rem 0 1.15rem; }
+  .mast-grid h1 { margin:0; font-family:"Noto Serif CJK KR",Georgia,serif; font-size:clamp(3rem,7vw,7.3rem); font-weight:900; line-height:1.05; letter-spacing:-.085em; white-space:nowrap; color:var(--plum); }
+  .mast-grid h1 a { display:inline-flex; align-items:baseline; gap:clamp(.35rem,1.2vw,1.1rem); text-decoration:none; }
+  .brand-en { font-family:Georgia,serif; font-weight:600; font-size:clamp(.9rem,2vw,1.7rem); letter-spacing:-.04em; }
+  .mast-info { text-align:right; padding-bottom:.15rem; }
+  .mast-info p { margin:.18rem 0; font-size:.82rem; color:var(--muted); }
+  .mast-info .topics { font-weight:750; font-size:.98rem; color:var(--ink); }
+  .edition-nav { display:flex; gap:clamp(1rem,3vw,2.2rem); border-top:1px solid var(--ink); border-bottom:2px solid var(--ink); }
+  .edition-nav a { font-size:.91rem; font-weight:750; padding:.75rem 0; text-decoration:none; }
+  .edition-nav a:hover { color:var(--plum); text-decoration:underline; }
+  main { padding-top:1.2rem; padding-bottom:4rem; }
+  .cover { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(0,1fr); gap:clamp(.8rem,2.2vw,2rem); padding-bottom:1.2rem; border-bottom:2px solid var(--ink); }
+  .cover a { text-decoration:none; }
+  .cover a:hover h2 { text-decoration:underline; }
+  .cover img { display:block; width:100%; min-width:0; height:100%; object-fit:cover; }
+  .cover h2 { font-family:"Noto Serif CJK KR",Georgia,serif; letter-spacing:-.045em; line-height:1.32; word-break:keep-all; overflow-wrap:anywhere; }
+  .cover-lead { display:grid; grid-template-rows:auto 1fr; align-content:start; gap:.75rem; }
+  .cover-lead img { grid-row:2; height:auto; aspect-ratio:1.75; max-height:460px; object-position:center 32%; }
+  .cover-lead div { grid-row:1; padding:.1rem .2rem .25rem; }
+  .cover-lead h2 { margin:.24rem 0 0; font-size:clamp(1.75rem,3.6vw,3.65rem); }
+  .story-label { color:var(--plum); font-size:.8rem; font-weight:850; }
+  .cover-side { display:grid; align-content:start; border-left:1px solid var(--line); padding-left:clamp(.75rem,1.7vw,1.5rem); }
+  .cover-brief { display:grid; grid-template-columns:minmax(0,1fr) minmax(80px,.6fr); align-items:center; gap:.8rem; padding:.8rem 0; border-bottom:1px solid var(--line); }
+  .cover-brief:first-child { padding-top:.15rem; }
+  .cover-brief img { grid-column:2; grid-row:1; aspect-ratio:1.25; height:auto; }
+  .cover-brief div { grid-column:1; grid-row:1; }
+  .cover-brief h2 { font-size:clamp(.98rem,1.7vw,1.55rem); margin:.24rem 0 0; }
+  #news { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1.2rem; }
+  section { min-width:0; scroll-margin:1rem; }
+  h2 { margin:0 0 .6rem; font-size:clamp(1.35rem,2.5vw,2rem); letter-spacing:-.045em; }
+  h3 { margin:0; font-size:1.03rem; }
+  article,.updates,.drafts { border-top:1px solid var(--line); padding:1rem 0; margin-bottom:.7rem; }
+  .drafts { border-top:2px solid var(--ink); margin-top:1.4rem; }
+  article header,.draft-actions { display:flex; justify-content:space-between; align-items:start; gap:.65rem; }
+  .draft-actions { justify-content:flex-start; align-items:center; margin:.6rem 0; }
+  .status { white-space:nowrap; padding:.12rem .4rem; font-size:.8rem; background:#e5dfd2; }
+  .success { background:var(--lime); }
+  .failure { background:var(--orange); }
+  .meta,time,.plan-status,.write-status,.update span { color:var(--muted); font-size:.86rem; }
+  .meta,.error { margin:.4rem 0; }
+  .error { color:#962a20; overflow-wrap:anywhere; }
+  summary { cursor:pointer; font-weight:650; font-size:.9rem; }
+  ul { margin:.3rem 0 0; padding-left:1.15rem; }
+  li { margin-bottom:.55rem; overflow-wrap:anywhere; }
+  time { display:block; }
+  .update { border-top:1px solid var(--line); margin-top:.5rem; padding-top:.5rem; }
+  .write-article,.edit-button { display:inline-block; cursor:pointer; padding:.28rem .55rem; font:inherit; font-size:.84rem; font-weight:750; border:1px solid var(--ink); background:transparent; color:var(--ink); text-decoration:none; }
+  .write-article { margin:.2rem .45rem .2rem 0; }
+  .plan-button { background:var(--lavender); }
+  .write-article:hover,.edit-button:hover { background:var(--ink); color:white; }
+  .write-article:disabled { cursor:wait; opacity:.65; }
+  .edit-button { background:var(--plum); color:white; }
+  .draft-editor { display:grid; gap:.5rem; }
+  .draft-editor label { font-weight:750; }
+  .draft-editor input,.draft-editor textarea { width:100%; padding:.65rem; border:1px solid var(--line); font:inherit; color:var(--ink); background:#fffaf3; }
+  .draft-editor textarea { resize:vertical; }
+  .story-view main { max-width:880px; }
+  .story-view .mast-grid h1 { font-size:clamp(2.8rem,6vw,5rem); }
+  .story-view .drafts { font-size:1.04rem; line-height:1.8; }
+  .story-view .drafts h2 { font-family:"Noto Serif CJK KR",Georgia,serif; font-size:clamp(1.85rem,4.7vw,3.25rem); line-height:1.3; margin-top:.8rem; }
+  .story-view .drafts > p, .planning-story p, .planning-story li { font-family:"Nanum Gothic", "Noto Sans CJK KR", sans-serif; }
+  .planning-story p { margin:1rem 0; }
+  .planning-story h3 { margin:1.5rem 0 .4rem; font-size:1.2rem; }
+  .planning-story figure { margin:1rem 0; }
+  .planning-story figcaption { font-size:.87rem; color:var(--muted); }
+  .planning-lead { font-weight:700; }
+  .draft-photo { display:block; max-width:100%; height:auto; margin:1rem 0; }
+  @media (max-width:720px) {
+    .mast-grid { flex-direction:column; align-items:start; gap:.45rem; padding:.85rem 0; }
+    .mast-grid h1 { font-size:clamp(2.65rem,11vw,4.3rem); }
+    .mast-info { text-align:left; }
+    .cover,#news { grid-template-columns:1fr; }
+    .cover-side { border-left:0; padding-left:0; }
+    .cover-brief { border-top:1px solid var(--line); border-bottom:0; }
+    .cover-brief:first-child { padding-top:.8rem; }
+    .cover-brief img { max-height:130px; }
+    .edition-nav a { font-size:.86rem; }
+  }
+</style>
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/icons/fandomnews-192.png">
+<meta name="theme-color" content="#7c253b">
+<meta name="apple-mobile-web-app-title" content="팬덤뉴스">
+<meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body class="story-view">
+<header class="masthead">
+
+  <div class="mast-grid">
+    <h1><a href="../index.html">팬덤뉴스 <span class="brand-en" lang="en">Fandomnews</span></a></h1>
+    <div class="mast-info">
+      <p class="topics">영화 · 드라마 · K팝 · K콘텐츠</p>
+      
+    </div>
+  </div>
+
+  <nav class="edition-nav" aria-label="뉴스룸 메뉴">
+    <a href="../index.html#planning-section">기획기사</a>
+    <a href="../index.html#draft-list">기사</a>
+    
+  </nav>
+</header>
+<main>
+  
+  <section class="drafts"><div class="draft-actions"><a href="../index.html">목록으로</a></div><h2>〈팬덤뉴스〉 크러쉬 라이브 메들리 100만 뷰, ‘삐그덕’에서 ‘Beautiful’까지</h2><img class="draft-photo" src="../images/20261214-110231-3cba8225.jpg" alt="크러쉬 기사 첨부 사진"><p>발표 기관 · 피네이션</p><p>공개일 · 2026년 12월 14일</p><p>아이유가 피처링한 신곡 ‘삐그덕’에서 ‘SOFA’, ‘Beautiful’까지, 크러쉬가 한 편에 엮은 라이브 메들리가 유튜브 조회수 100만 회를 넘겼다. 소속사 피네이션에 따르면 11월 20일 공개된 영상은 12월 14일 정오께 이 기록을 넘어섰다.</p><p>눈길을 끄는 건 신곡과 대표곡을 한 번에 들을 수 있는 구성이다. 그루비룸의 ‘Yes or No’로 시작해 1분 46초에 ‘삐그덕’이 나오고, 중반에는 ‘SOFA’와 ‘Beautiful’이 이어진다. 후반에는 ‘잊어버리지마’와 ‘가끔’도 나온다. 신곡으로 크러쉬를 접한 사람과 예전 곡을 다시 듣고 싶은 팬 모두 각자 익숙한 곡에서 다른 무대로 넘어갈 수 있다.</p><p>연말 콘서트 ‘2026 CRUSH CONCERT [CRUSH H♥UR]’는 12월 25일부터 27일까지 서울 올림픽공원 티켓링크 라이브 아레나에서 열린다. 피네이션에 따르면 당초 예정됐던 25일과 26일 공연은 전석 매진됐고, 27일 회차가 추가됐다. 추가 회차는 영상이 100만 회를 넘기기 전에 이미 공지됐다.</p></section>
+  
+  <!-- news -->
+</main>
+
+</body>
+</html>

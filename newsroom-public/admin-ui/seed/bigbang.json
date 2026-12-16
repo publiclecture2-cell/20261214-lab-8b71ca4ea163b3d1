@@ -1,0 +1,279 @@
+{
+  "title": "빅뱅, 日 도쿄돔서 3일간 16만명 동원…“소중한 기적”",
+  "source": "https://www.yna.co.kr/view/AKR20261216077400005",
+  "cards": [
+    {
+      "background": "#120f17",
+      "layers": [
+        {
+          "kind": "image",
+          "src": "/admin-ui/seed/photo-1.jpg",
+          "x": 0,
+          "y": 468,
+          "w": 1080,
+          "h": 720
+        },
+        {
+          "kind": "text",
+          "text": "FANDOMNEWS  /  K팝",
+          "x": 76,
+          "y": 52,
+          "w": 910,
+          "h": 72,
+          "size": 31,
+          "color": "#ffc6a6",
+          "weight": 800,
+          "align": "left",
+          "font": "sans"
+        },
+        {
+          "kind": "text",
+          "text": "빅뱅, 9년 만에\n도쿄 돔에 다시 서다",
+          "x": 112,
+          "y": 190,
+          "w": 925,
+          "h": 291,
+          "size": 84,
+          "color": "#ffe8b8",
+          "weight": 900,
+          "align": "left",
+          "font": "sans"
+        },
+        {
+          "kind": "text",
+          "text": "데뷔 20주년 월드투어\n도쿄 공연 사흘 전석 매진",
+          "x": 82,
+          "y": 421,
+          "w": 880,
+          "h": 147,
+          "size": 42,
+          "color": "#ffe4d5",
+          "weight": 700,
+          "align": "left",
+          "font": "sans"
+        },
+        {
+          "kind": "text",
+          "text": "사진 · 제공 자료",
+          "x": 78,
+          "y": 1287,
+          "w": 900,
+          "h": 60,
+          "size": 24,
+          "color": "#ffffff",
+          "weight": 700,
+          "align": "left",
+          "font": "sans"
+        }
+      ]
+    },
+    {
+      "background": "#120f17",
+      "layers": [
+        {
+          "kind": "image",
+          "src": "/admin-ui/seed/photo-2.jpg",
+          "x": 0,
+          "y": 468,
+          "w": 1080,
+          "h": 720
+        },
+        {
+          "kind": "text",
+          "text": "도쿄 돔  /  2026.12.13–15",
+          "x": 76,
+          "y": 52,
+          "w": 925,
+          "h": 74,
+          "size": 32,
+          "color": "#b4c7ff",
+          "weight": 800,
+          "align": "left",
+          "font": "sans"
+        },
+        {
+          "kind": "text",
+          "text": "약 16만 5천 명",
+          "x": 72,
+          "y": 186,
+          "w": 941,
+          "h": 208,
+          "size": 90,
+          "color": "#ffffff",
+          "weight": 900,
+          "align": "left",
+          "font": "sans"
+        },
+        {
+          "kind": "text",
+          "text": "도쿄 돔 공연 3회 합산 관객\n오사카·나고야에 이어 전석 매진",
+          "x": 80,
+          "y": 324,
+          "w": 920,
+          "h": 138,
+          "size": 40,
+          "color": "#e5ebff",
+          "weight": 700,
+          "align": "left",
+          "font": "sans"
+        },
+        {
+          "kind": "text",
+          "text": "사진 · 제공 자료",
+          "x": 78,
+          "y": 1287,
+          "w": 900,
+          "h": 60,
+          "size": 24,
+          "color": "#ffffff",
+          "weight": 700,
+          "align": "left",
+          "font": "sans"
+        }
+      ]
+    },
+    {
+      "background": "#120f17",
+      "layers": [
+        {
+          "kind": "image",
+          "src": "/admin-ui/seed/photo-3.jpg",
+          "x": 0,
+          "y": 468,
+          "w": 1080,
+          "h": 720
+        },
+        {
+          "kind": "text",
+          "text": "도쿄 돔  /  세트리스트",
+          "x": 76,
+          "y": 52,
+          "w": 925,
+          "h": 74,
+          "size": 32,
+          "color": "#c5baff",
+          "weight": 800,
+          "align": "left",
+          "font": "sans"
+        },
+        {
+          "kind": "text",
+          "text": "신곡 ‘기립’으로\n공연의 문을 열다",
+          "x": 72,
+          "y": 166,
+          "w": 947,
+          "h": 264,
+          "size": 76,
+          "color": "#ffffff",
+          "weight": 900,
+          "align": "left",
+          "font": "sans"
+        },
+        {
+          "kind": "text",
+          "text": "‘FANTASTIC BABY’, ‘TONIGHT’,\n‘하루하루’는 일본어로 불렀다.",
+          "x": 80,
+          "y": 362,
+          "w": 925,
+          "h": 129,
+          "size": 37,
+          "color": "#ede9ff",
+          "weight": 700,
+          "align": "left",
+          "font": "sans"
+        },
+        {
+          "kind": "text",
+          "text": "사진 · 제공 자료",
+          "x": 78,
+          "y": 1287,
+          "w": 900,
+          "h": 60,
+          "size": 24,
+          "color": "#ffffff",
+          "weight": 700,
+          "align": "left",
+          "font": "sans"
+        }
+      ]
+    },
+    {
+      "background": "#120f17",
+      "layers": [
+        {
+          "kind": "image",
+          "src": "/admin-ui/seed/photo-4.jpg",
+          "x": 0,
+          "y": 468,
+          "w": 1080,
+          "h": 720
+        },
+        {
+          "kind": "text",
+          "text": "20주년 월드투어  /  다음 무대",
+          "x": 76,
+          "y": 52,
+          "w": 925,
+          "h": 74,
+          "size": 32,
+          "color": "#ffde99",
+          "weight": 800,
+          "align": "left",
+          "font": "sans"
+        },
+        {
+          "kind": "text",
+          "text": "일본 돔 투어의\n마지막은 후쿠오카",
+          "x": 72,
+          "y": 155,
+          "w": 950,
+          "h": 243,
+          "size": 70,
+          "color": "#ffffff",
+          "weight": 900,
+          "align": "left",
+          "font": "sans"
+        },
+        {
+          "kind": "text",
+          "text": "12월 26·27일 미즈호 PayPay 돔\n월드투어는 20개 도시·41회 규모",
+          "x": 80,
+          "y": 342,
+          "w": 920,
+          "h": 132,
+          "size": 38,
+          "color": "#fff0cf",
+          "weight": 700,
+          "align": "left",
+          "font": "sans"
+        },
+        {
+          "kind": "text",
+          "text": "관련 공개 기사 · 연합뉴스\n빅뱅, 日 도쿄돔서 3일간 16만명 동원…“소중한 기적”\nhttps://www.yna.co.kr/view/AKR20261216077400005",
+          "x": 76,
+          "y": 1192,
+          "w": 930,
+          "h": 98,
+          "size": 23,
+          "color": "#ffffff",
+          "weight": 700,
+          "align": "left",
+          "font": "sans"
+        },
+        {
+          "kind": "text",
+          "text": "사진 · 제공 자료",
+          "x": 78,
+          "y": 1287,
+          "w": 900,
+          "h": 60,
+          "size": 24,
+          "color": "#ffffff",
+          "weight": 700,
+          "align": "left",
+          "font": "sans"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "팬덤뉴스",
+  "short_name": "팬덤뉴스",
+  "lang": "ko",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fcfaf7",
+  "theme_color": "#7c253b",
+  "icons": [
+    {"src": "/icons/fandomnews-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/fandomnews-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
